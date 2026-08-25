@@ -1,0 +1,10 @@
+variable,analysis,comparison,difference,p_holm_or_overall,source
+Plasma nitrite,Additional mixed model analysis,Overall season effect,,5.923622978463483e-06,Additional Python joint Wald test
+Plasma nitrite,Additional mixed model analysis,Summer vs Winter,9.187673565970869,0.0437133914428931,"Additional Python Wald contrast, Holm adjusted"
+Plasma nitrite,Additional mixed model analysis,Summer vs Spring,13.020425170260971,0.015742677934508897,"Additional Python Wald contrast, Holm adjusted"
+VO2peak,Full sample,Summer vs Winter,2.1,0.033,"Submitted honours report, Table 3"
+VO2peak,Full sample,Summer vs Spring,3.2,0.001,"Submitted honours report, Table 3"
+MAP,Full sample,Summer vs Autumn,-4.2,0.015,"Submitted honours report, Table 3"
+MAP,Full sample,Summer vs Winter,-4.9,0.004,"Submitted honours report, Table 3"
+MAP,Nitrite adjusted,Summer vs Winter,-4.4,0.038,"Submitted honours report, Table 3"
+MAP,"Nitrite subset, no nitrite covariate",Summer vs Winter,-5.0,0.022,"Submitted honours report, Table 3"
